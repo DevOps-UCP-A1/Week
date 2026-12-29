@@ -7,3 +7,4 @@ jobs:
     steps:
       - name: Welcome Step
         run: echo "Welcome to the very first workflow!"
+      - run: echo "Second Step in the wf"
