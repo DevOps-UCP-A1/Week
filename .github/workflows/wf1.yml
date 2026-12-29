@@ -13,3 +13,7 @@ jobs:
     steps:
       - name: Name of the owner of the repository
         run: echo "The owner of this repository is Faiq"
+      - name: check sw installations
+        run: git --version
+          node --version
+          npm --version
